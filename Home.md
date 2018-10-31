@@ -6,8 +6,8 @@ Not all the a reports in the above repository were used
 
 Only the annual reports were chose for database reconstruction that is 
 
-    • Kenya Controller of Budgets Report FY2016/2017
-    • Kenya Controller of Budgets Report FY2015/2016
+    • [Kenya Controller of Budgets Report FY2016/2017](https://github.com/kabuchanga/KE-budgetsDB/blob/master/raw/CBIRR%20FY2016-2017.pdf)
+    • [Kenya Controller of Budgets Report FY2015/2016](https://github.com/kabuchanga/KE-budgetsDB/blob/master/raw/CBIRR%20FY%202015-2016.pdf)
 
 Important Acronyms
 
